@@ -30,12 +30,15 @@ const projects: Project[] = [
 			'Plataforma web que simplifica la gestión de incapacidades laborales, automatizando los procesos administrativos del área de recursos humanos para que las empresas ahorren tiempo y reduzcan errores.',
 		github: 'https://github.com/smartinezhe/sistema-incapacidades',
 		image: Proyecto1,
-		imageAlt: 'Sistema de Gestión de Incapacidades Laborales',
+		imageAlt:
+			'Dashboard del sistema con indicadores y tablas de datos sobre las incapacidades laborales.',
 		tags: [TECHS.LARAVEL, TECHS.FILAMENT, TECHS.TAILWIND, TECHS.MYSQL],
 	},
 ];
 ---
 
 <div class="flex flex-col gap-16">
-	{projects.map((project) => <ProjectCard {...project} />)}
+	{projects.map((project) => (
+		<ProjectCard {...project} />
+	))}
 </div>
