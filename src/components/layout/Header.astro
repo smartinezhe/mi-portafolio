@@ -265,6 +265,11 @@ const menuButtonClass = `
 		...new Set(Array.from(links, (link) => link.dataset.section ?? '')),
 	].filter(Boolean);
 
+	// Elementos de las secciones a observar, ignorando ids inexistentes.
+	const observed = ['inicio', ...ids]
+		.map((id) => document.getElementById(id))
+		.filter((el): el is HTMLElement => el !== null);
+
 	/*
 	 * Marca como activo el enlace de la sección indicada y desmarca los
 	 * demás. Con `null` no queda ninguno activo.
@@ -277,12 +282,12 @@ const menuButtonClass = `
 		});
 	};
 
-	if (ids.length > 0) {
-		// Elementos de las secciones a observar, ignorando ids inexistentes.
-		const observed = ['inicio', ...ids]
-			.map((id) => document.getElementById(id))
-			.filter((el): el is HTMLElement => el !== null);
-
+	/*
+	 * Solo se activa si la página contiene alguna de las secciones. En la
+	 * 404 los enlaces existen pero las secciones no, y sin esta comprobación
+	 * el listener de scroll marcaría "Contacto" al llegar al final.
+	 */
+	if (observed.length > 0) {
 		/*
 		 * `rootMargin` reduce la zona de detección a una franja entre el
 		 * 35% y el 40% de la altura de la ventana. La sección que cruza
