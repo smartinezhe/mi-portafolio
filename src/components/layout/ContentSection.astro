@@ -24,7 +24,8 @@ interface Props {
 const {id, title, class: className = ''}: Props = Astro.props;
 
 /*
- * Espaciado compartido por las secciones que incluyen título.
+ * Espaciado vertical entre los elementos de la sección (título y
+ * contenido). Se aplica a todas las secciones, tengan o no título.
  */
 const contentSectionClass = `
 	space-y-6

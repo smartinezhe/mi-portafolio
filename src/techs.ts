@@ -2,7 +2,8 @@ import type {Tech} from './types';
 
 /*
  * Catálogo único de tecnologías. Para agregar una nueva, defínela aquí
- * y luego úsala en STACK (carrusel) o en los tags de cada proyecto.
+ * y luego úsala en STACK_GROUPS (sección "Acerca de Mí") o en los tags
+ * de cada proyecto.
  */
 export const TECHS = {
 	HTML5: {name: 'HTML5', color: '#FB490B'},

@@ -3,7 +3,7 @@ import type {ImageMetadata} from 'astro';
 
 /*
  * Representa una tecnología o herramienta del stack de desarrollo.
- * Se usa tanto en la sección "Acerca de Mí" (carrusel de tecnologías)
+ * Se usa tanto en la sección "Acerca de Mí" (stack agrupado por categoría)
  * como en las tarjetas de proyectos (etiquetas de stack utilizado).
  */
 export interface Tech {
