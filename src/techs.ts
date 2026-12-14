@@ -9,4 +9,5 @@ export const TECHS = {
 	MYSQL: {name: 'MySQL', color: '#00BBA7'},
 	LARAVEL: {name: 'Laravel', color: '#FF2D20'},
 	FILAMENT: {name: 'Filament', color: '#EFAF5D'},
+	LIVEWIRE: {name: 'Livewire', color: '#FB70A9'},
 } as const satisfies Record<string, Tech>;
