@@ -8,19 +8,36 @@ import type {Project} from '../../types';
 
 // Imágenes.
 import Proyecto1 from '../../assets/img-projects/proyecto1.webp';
+import Proyecto2 from '../../assets/img-projects/proyecto2.webp';
 
 /*
- * Lista de proyectos del portafolio. Las tecnologías se toman del
- * catálogo central (`techs.ts`).
+ * Lista de proyectos del portafolio, del más reciente al más antiguo.
+ * Las tecnologías se toman del catálogo central (`techs.ts`).
  */
 const projects: Project[] = [
 	{
+		title: 'MemberFit – Sistema de Gestión para Gimnasios',
+		description:
+			'Aplicación web para administrar gimnasios desde un solo lugar: socios, membresías, pagos, asistencia y vencimientos. Incluye dashboard con indicadores, autenticación de dos factores, acceso por roles y reportes en PDF y Excel.',
+		github: 'https://github.com/smartinezhe/member-fit',
+		image: Proyecto2,
+		imageAlt: 'Panel administrativo de MemberFit con indicadores',
+		tags: [
+			TECHS.LARAVEL,
+			TECHS.FILAMENT,
+			TECHS.LIVEWIRE,
+			TECHS.TAILWIND,
+			TECHS.MYSQL,
+		],
+	},
+	{
 		title: 'Sistema de Gestión de Incapacidades Laborales',
 		description:
-			'Plataforma web que simplifica la gestión de incapacidades laborales, automatizando los procesos administrativos del área de recursos humanos para que las empresas ahorren tiempo y reduzcan errores.',
+			'Aplicación web que digitaliza la gestión de incapacidades laborales en pequeñas y medianas empresas. Permite al área de talento humano registrar y dar seguimiento a cada caso, administrar empleados y EPS, y generar reportes en PDF, con acceso controlado por roles.',
 		github: 'https://github.com/smartinezhe/sistema-incapacidades',
 		image: Proyecto1,
-		imageAlt: 'Sistema de Gestión de Incapacidades Laborales',
+		imageAlt:
+			'Panel administrativo del Sistema de Gestión de Incapacidades Laborales con indicadores',
 		tags: [
 			TECHS.LARAVEL,
 			TECHS.FILAMENT,
