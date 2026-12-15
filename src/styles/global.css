@@ -8,6 +8,7 @@
 }
 
 html {
+	color-scheme: dark;
 	font-family: 'JetBrains Mono Variable', monospace;
 	scroll-behavior: smooth;
 }
