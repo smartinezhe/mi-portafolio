@@ -9,7 +9,7 @@
 // Tipos.
 import type {HTMLAttributes} from 'astro/types';
 
-type Variant = 'slate' | 'email' | 'linkedin';
+type Variant = 'slate' | 'email' | 'linkedin' | 'cyan';
 
 interface Props extends HTMLAttributes<'a'> {
 	variant?: Variant;
@@ -54,11 +54,17 @@ const baseButtonClass = `
  * Variantes de color: cara, texto, borde sólido y anillo de foco.
  */
 const variants: Record<Variant, string> = {
-	email: `
-		bg-amber-400
+	cyan: `
+		bg-cyan-400
 		text-black
-		[--btn-edge:var(--color-amber-600)]
-		focus-visible:ring-amber-300
+		[--btn-edge:var(--color-cyan-600)]
+		focus-visible:ring-cyan-300
+	`,
+	email: `
+		bg-violet-400
+	    text-black
+	    [--btn-edge:var(--color-violet-600)]
+	    focus-visible:ring-violet-300
 	`,
 	linkedin: `
 		bg-sky-700
