@@ -1,5 +1,5 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/jetbrains-mono';
+@import '@fontsource-variable/fira-code';
 
 @theme {
 	--color-background: #191b21;
@@ -8,7 +8,7 @@
 
 html {
 	color-scheme: dark;
-	font-family: 'JetBrains Mono Variable', monospace;
+	font-family: 'Fira Code Variable', monospace;
 	scroll-behavior: smooth;
 }
 
